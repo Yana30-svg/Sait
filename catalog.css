@@ -1,0 +1,144 @@
+/* ========== Page Header ========== */
+.page-header {
+    padding: 3rem 0 1.5rem;
+    background: var(--bg-secondary);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.page-header h1 {
+    font-size: 2.4rem;
+    margin-bottom: 0.3rem;
+}
+
+.page-header p {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+}
+
+/* ========== Catalog Section ========== */
+.catalog-section {
+    padding: 2rem 0 4rem;
+}
+
+/* ========== Product Card (дополнения) ========== */
+.product-card {
+    background: var(--bg-card);
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px var(--shadow-color);
+}
+
+.product-image {
+    height: 280px;
+    background: var(--bg-hero);
+    position: relative;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: var(--product-badge-bg);
+    color: var(--product-badge-text);
+    padding: 0.2rem 0.8rem;
+    font-size: 0.7rem;
+    font-weight: 700;
+    border-radius: 4px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.product-content {
+    padding: 1.2rem 1.5rem 1.5rem;
+}
+
+.product-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+}
+
+.product-desc {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    margin-bottom: 0.8rem;
+}
+
+.product-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.product-price {
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.product-price.old-price {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    text-decoration: line-through;
+    font-weight: 400;
+    margin-right: 0.3rem;
+}
+
+.product-category {
+    font-size: 0.75rem;
+    padding: 0.2rem 0.8rem;
+    border-radius: 30px;
+    background: var(--accent-light);
+    color: var(--text-secondary);
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.btn-add-to-cart {
+    width: 100%;
+    padding: 0.6rem;
+    margin-top: 0.8rem;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    background: var(--accent-color);
+    color: var(--bg-primary);
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-add-to-cart:hover {
+    opacity: 0.8;
+    transform: scale(0.98);
+}
+
+/* ========== Adaptive ========== */
+@media (max-width: 768px) {
+    .page-header h1 {
+        font-size: 1.8rem;
+    }
+    .product-image {
+        height: 200px;
+    }
+}
+
+@media (max-width: 480px) {
+    .product-image {
+        height: 250px;
+    }
+}

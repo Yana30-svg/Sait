@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>О нас — URBAN TEEN</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="about.css" />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#0D0D0D" />
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <div class="logo">
+                <span class="logo-icon">✦</span>
+                <span class="logo-text">URBAN TEEN</span>
+            </div>
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Главная</a>
+                <a href="catalog.html" class="nav-link">Каталог</a>
+                <a href="about.html" class="nav-link active">О нас</a>
+                <a href="contacts.html" class="nav-link">Контакты</a>
+            </nav>
+            <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+                <span class="theme-icon">☀️</span>
+            </button>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Открыть меню">☰</button>
+        </div>
+        <div class="mobile-nav" id="mobileNav">
+            <a href="index.html" class="nav-link">Главная</a>
+            <a href="catalog.html" class="nav-link">Каталог</a>
+            <a href="about.html" class="nav-link active">О нас</a>
+            <a href="contacts.html" class="nav-link">Контакты</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>О бренде URBAN TEEN</h1>
+                <p>Модная одежда для тех, кто выбирает свободу</p>
+            </div>
+        </section>
+
+        <section class="about-story">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h2>Мы создаём стиль для подростков</h2>
+                        <p>
+                            URBAN TEEN — это российский бренд одежды для подростков от 12 до 17 лет.
+                            Мы объединяем уличную культуру, современные тренды и комфорт.
+                        </p>
+                        <p>
+                            Наша миссия — дать каждому подростку возможность выражать себя через одежду.
+                            Мы используем только качественные материалы и следим за актуальностью дизайна.
+                        </p>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <span class="stat-number" data-count="5">0</span>
+                                <span class="stat-label">лет на рынке</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" data-count="15000">0</span>
+                                <span class="stat-label">довольных клиентов</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" data-count="200">0</span>
+                                <span class="stat-label">моделей в коллекции</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?w=600&h=450&fit=crop" 
+                             alt="О нас" 
+                             style="width:100%; max-width:500px; border-radius:20px; box-shadow: 0 12px 40px var(--shadow-color); object-fit:cover; aspect-ratio:4/3;"
+                             onerror="this.style.display='none'; this.parentNode.innerHTML='<div class=\\'about-placeholder\\'>✦</div>'">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-team">
+            <div class="container">
+                <h2 class="section-title">Наша команда</h2>
+                <div class="team-grid">
+                    <div class="team-card">
+                        <div class="team-photo">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop&crop=face" 
+                                 alt="Анна Кузнецова" 
+                                 style="width:100%; height:100%; border-radius:50%; object-fit:cover;"
+                                 onerror="this.style.display='none'; this.parentNode.textContent='✦'">
+                        </div>
+                        <h3>Анна Кузнецова</h3>
+                        <p>Основатель, креативный директор</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-photo">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&h=200&fit=crop&crop=face" 
+                                 alt="Мария Соколова" 
+                                 style="width:100%; height:100%; border-radius:50%; object-fit:cover;"
+                                 onerror="this.style.display='none'; this.parentNode.textContent='✦'">
+                        </div>
+                        <h3>Мария Соколова</h3>
+                        <p>Главный дизайнер</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-photo">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&h=200&fit=crop&crop=face" 
+                                 alt="Игорь Петров" 
+                                 style="width:100%; height:100%; border-radius:50%; object-fit:cover;"
+                                 onerror="this.style.display='none'; this.parentNode.textContent='✦'">
+                        </div>
+                        <h3>Игорь Петров</h3>
+                        <p>Менеджер по закупкам</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-info">
+                <div class="logo">
+                    <span class="logo-icon">✦</span>
+                    <span class="logo-text">URBAN TEEN</span>
+                </div>
+                <p>Стильная одежда для подростков</p>
+                <p>© 2026 URBAN TEEN. Все права защищены.</p>
+            </div>
+            <div class="footer-nav">
+                <a href="index.html">Главная</a>
+                <a href="catalog.html">Каталог</a>
+                <a href="about.html">О нас</a>
+                <a href="contacts.html">Контакты</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

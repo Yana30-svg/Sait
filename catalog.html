@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Каталог — URBAN TEEN</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="catalog.css" />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#0D0D0D" />
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <div class="logo">
+                <span class="logo-icon">✦</span>
+                <span class="logo-text">URBAN TEEN</span>
+            </div>
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Главная</a>
+                <a href="catalog.html" class="nav-link active">Каталог</a>
+                <a href="about.html" class="nav-link">О нас</a>
+                <a href="contacts.html" class="nav-link">Контакты</a>
+            </nav>
+            <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+                <span class="theme-icon">☀️</span>
+            </button>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Открыть меню">☰</button>
+        </div>
+        <div class="mobile-nav" id="mobileNav">
+            <a href="index.html" class="nav-link">Главная</a>
+            <a href="catalog.html" class="nav-link active">Каталог</a>
+            <a href="about.html" class="nav-link">О нас</a>
+            <a href="contacts.html" class="nav-link">Контакты</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Каталог</h1>
+                <p>Стильная одежда для повседневной жизни</p>
+            </div>
+        </section>
+
+        <section class="catalog-section">
+            <div class="container">
+                <div class="catalog-grid" id="catalogGrid">
+
+                    <!-- ТОВАР 1: ФУТБОЛКА -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=500&fit=crop" 
+                                 alt="Футболка оверсайз" 
+                                 style="width:100%; height:100%; object-fit:cover;"
+                                 onerror="this.style.display='none'; this.parentNode.innerHTML='✦'">
+                            <span class="product-badge">NEW</span>
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Футболка оверсайз</h3>
+                            <p class="product-desc">Хлопок 100%, свободный крой, принт на груди</p>
+                            <div class="product-meta">
+                                <span class="product-price">1 990 ₽</span>
+                                <span class="product-category">Футболки</span>
+                            </div>
+                            <button class="btn btn-add-to-cart">В корзину</button>
+                        </div>
+                    </div>
+
+                    <!-- ТОВАР 2: ХУДИ -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400&h=500&fit=crop" 
+                                 alt="Худи с капюшоном" 
+                                 style="width:100%; height:100%; object-fit:cover;"
+                                 onerror="this.style.display='none'; this.parentNode.innerHTML='✦'">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Худи с капюшоном</h3>
+                            <p class="product-desc">Тёплый футер, принт на спине, карман-кенгуру</p>
+                            <div class="product-meta">
+                                <span class="product-price">3 490 ₽</span>
+                                <span class="product-category">Худи</span>
+                            </div>
+                            <button class="btn btn-add-to-cart">В корзину</button>
+                        </div>
+                    </div>
+
+                    <!-- ТОВАР 3: ДЖИНСЫ СКИННИ -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=400&h=500&fit=crop" 
+                                 alt="Джинсы скинни" 
+                                 style="width:100%; height:100%; object-fit:cover;"
+                                 onerror="this.style.display='none'; this.parentNode.innerHTML='✦'">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Джинсы скинни</h3>
+                            <p class="product-desc">Эластичный деним, 5 карманов, классическая посадка</p>
+                            <div class="product-meta">
+                                <span class="product-price">3 990 ₽</span>
+                                <span class="product-category">Джинсы</span>
+                            </div>
+                            <button class="btn btn-add-to-cart">В корзину</button>
+                        </div>
+                    </div>
+
+                    <!-- ТОВАР 4: СВИТШОТ -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1583744946564-b52ac1c389c8?w=400&h=500&fit=crop" 
+                                 alt="Свитшот" 
+                                 style="width:100%; height:100%; object-fit:cover;"
+                                 onerror="this.style.display='none'; this.parentNode.innerHTML='✦'">
+                            <span class="product-badge">SALE</span>
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Свитшот с принтом</h3>
+                            <p class="product-desc">Хлопок 80%, полиэстер 20%, мягкий на ощупь</p>
+                            <div class="product-meta">
+                                <span class="product-price old-price">2 990 ₽</span>
+                                <span class="product-price">1 990 ₽</span>
+                                <span class="product-category">Худи</span>
+                            </div>
+                            <button class="btn btn-add-to-cart">В корзину</button>
+                        </div>
+                    </div>
+
+                    <!-- ТОВАР 5: КУРТКА-БОМБЕР -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=500&fit=crop" 
+                                 alt="Куртка-бомбер" 
+                                 style="width:100%; height:100%; object-fit:cover;"
+                                 onerror="this.style.display='none'; this.parentNode.innerHTML='✦'">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Куртка-бомбер</h3>
+                            <p class="product-desc">Нейлон, утеплитель, ветрозащита, 2 кармана</p>
+                            <div class="product-meta">
+                                <span class="product-price old-price">6 990 ₽</span>
+                                <span class="product-price">4 990 ₽</span>
+                                <span class="product-category">Куртки</span>
+                            </div>
+                            <button class="btn btn-add-to-cart">В корзину</button>
+                        </div>
+                    </div>
+
+                    <!-- ТОВАР 6: ЛОНГСЛИВ -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=400&h=500&fit=crop" 
+                                 alt="Лонгслив" 
+                                 style="width:100%; height:100%; object-fit:cover;"
+                                 onerror="this.style.display='none'; this.parentNode.innerHTML='✦'">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Лонгслив</h3>
+                            <p class="product-desc">Хлопок 100%, удлинённый рукав, принт</p>
+                            <div class="product-meta">
+                                <span class="product-price">2 490 ₽</span>
+                                <span class="product-category">Футболки</span>
+                            </div>
+                            <button class="btn btn-add-to-cart">В корзину</button>
+                        </div>
+                    </div>
+
+                    <!-- ТОВАР 7: ДЖИНСЫ КАРГО -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1584865288642-42078afe6942?w=400&h=500&fit=crop" 
+                                 alt="Джинсы карго" 
+                                 style="width:100%; height:100%; object-fit:cover;"
+                                 onerror="this.style.display='none'; this.parentNode.innerHTML='✦'">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Джинсы карго</h3>
+                            <p class="product-desc">Свободный крой, накладные карманы, ремень в комплекте</p>
+                            <div class="product-meta">
+                                <span class="product-price">4 490 ₽</span>
+                                <span class="product-category">Джинсы</span>
+                            </div>
+                            <button class="btn btn-add-to-cart">В корзину</button>
+                        </div>
+                    </div>
+
+                    <!-- ========================================== -->
+                    <!-- ТОВАР 8: ПАРКА (ИСПРАВЛЕНО)                -->
+                    <!-- ========================================== -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1541698444082-1d7b6c9c5c8b?w=400&h=500&fit=crop" 
+                                 alt="Парка зимняя" 
+                                 style="width:100%; height:100%; object-fit:cover;"
+                                 onerror="this.style.display='none'; this.parentNode.innerHTML='✦'">
+                            <span class="product-badge">NEW</span>
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Парка зимняя</h3>
+                            <p class="product-desc">Водоотталкивающая ткань, меховой воротник, утеплённая подкладка</p>
+                            <div class="product-meta">
+                                <span class="product-price">7 990 ₽</span>
+                                <span class="product-category">Куртки</span>
+                            </div>
+                            <button class="btn btn-add-to-cart">В корзину</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-info">
+                <div class="logo">
+                    <span class="logo-icon">✦</span>
+                    <span class="logo-text">URBAN TEEN</span>
+                </div>
+                <p>Стильная одежда для подростков</p>
+                <p>© 2026 URBAN TEEN. Все права защищены.</p>
+            </div>
+            <div class="footer-nav">
+                <a href="index.html">Главная</a>
+                <a href="catalog.html">Каталог</a>
+                <a href="about.html">О нас</a>
+                <a href="contacts.html">Контакты</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
